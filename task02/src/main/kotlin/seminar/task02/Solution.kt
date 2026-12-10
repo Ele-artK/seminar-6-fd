@@ -8,4 +8,6 @@ fun affordableNames(products: List<Product>, maxPrice: Int): List<String> {
 
 fun validScores(raw: List<String>): List<Int> {
     return raw.mapNotNull{it.trim().toIntOrNull()}.filter{it in 0..100}
+
+
 }
