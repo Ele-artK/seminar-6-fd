@@ -5,5 +5,5 @@ data class Receipt(val totalItems: Int, val totalCost: Long)
 
 fun receipt(lines: List<CartLine>): Receipt {
     val ir = Receipt(0,0L)
-    return lines.fold(ir){acc, line -> Receipt(acc.totalItems+line.quantity, acc.totalCost+(line.unitPrice*line.quantity).toLong()) }
+    return lines.fold(ir){acc, line -> Receipt(acc.totalItems+line.quantity, (acc.totalCost+(line.unitPrice.toLong()*line.quantity))) }
 }
